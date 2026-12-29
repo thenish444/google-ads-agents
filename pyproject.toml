@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "google-ads-agents"
+version = "0.1.0"
+description = "Approval-gated AI agents for full-stack Google Ads performance marketing"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Mohd Danish"}]
+dependencies = []
+
+[project.scripts]
+google-ads-agents = "google_ads_agents.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,9 @@
+date,campaign,channel,spend,impressions,clicks,conversions,leads,contacted,counselling,qualified,paid,revenue,budget_daily
+2026-12-22,Search_EdTech_Core,Search,42000,18000,2100,180,180,140,95,60,28,840000,45000
+2026-12-23,Search_EdTech_Core,Search,44500,18500,2150,172,172,128,82,52,24,720000,45000
+2026-12-22,PMax_D2C_Prospecting,Performance Max,68000,420000,6300,210,0,0,0,0,210,525000,60000
+2026-12-23,PMax_D2C_Prospecting,Performance Max,71500,435000,6400,188,0,0,0,0,188,451200,60000
+2026-12-22,DemandGen_YouTube,Demand Gen,25000,900000,4500,45,45,20,8,4,1,30000,25000
+2026-12-23,DemandGen_YouTube,Demand Gen,26000,920000,4600,40,40,16,6,3,1,30000,25000
+2026-12-22,Shopping_Feed_Core,Shopping,38000,260000,5200,260,0,0,0,0,260,780000,40000
+2026-12-23,Shopping_Feed_Core,Shopping,39500,265000,5300,255,0,0,0,0,255,765000,40000

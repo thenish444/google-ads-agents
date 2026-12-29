@@ -1,0 +1,6 @@
+url_or_sku,status,issue,price_match,stock,load_seconds
+https://example.com/mba,200,,true,in_stock,1.8
+https://example.com/mba-emi,404,Broken landing page,false,out_of_stock,4.9
+SKU-1001,200,,true,in_stock,1.2
+SKU-1002,200,Feed price mismatch,false,in_stock,1.4
+SKU-1003,200,Out of stock but still advertised,true,out_of_stock,1.1
