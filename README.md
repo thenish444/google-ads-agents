@@ -1,5 +1,23 @@
 # Google Ads Agents
 
+**10 agents to run Google Ads without a big team.**
+
+For solo performance marketers and small teams handling serious budgets. The agents check spend, search terms, creatives, lead quality and landing pages, then recommend what to change. You approve before anything goes live.
+
+**Try it in 2 minutes, no account or keys needed:** run the demo on sample data below and read the findings.
+
+By [Mohd Danish](https://ansaridanish.com), Head of Performance Marketing. Free and open source, MIT licence.
+
+## What the demo shows
+
+```text
+$ PYTHONPATH=src python3 -m google_ads_agents demo --enqueue
+26 findings on sample data, including wasted search terms,
+a broken landing page, feed price and stock issues,
+and a Monday report. Recommendations wait for your approval.
+```
+
+
 **Become a full-stack performance marketer. Automate Google Ads work, with human approvals.**
 
 By [Mohd Danish](https://www.ansaridanish.com) — performance marketing leader, Delhi NCR, 10+ years across Meta, Google and app UA.
